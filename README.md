@@ -47,7 +47,7 @@ I'm also the founder of **Fixera Platforms**, a platform dedicated to creating i
 
 ## Connect With Me
 
-* **Portfolio:** [eugineweks.vercel.app](https://vercel.app)
-* **LinkedIn:** [://linkedin.com](https://www.://linkedin.com)
+* **Portfolio:** [eugineweks.vercel.app](https://eugineweks.vercel.app)
+* **LinkedIn:** [://linkedin.com](https://www.linkedin.com/in/eugine-weks-b22652384)
 * **Venture:** Fixera Platforms — *Building practical software solutions for communities and businesses.*
 * 
